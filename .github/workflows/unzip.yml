@@ -1,21 +1,33 @@
-name: Extract ZIP
+name: Unzip imageandtoolsfolder
+
 on:
-  workflow_dispatch:
+  push:
+    paths:
+      - 'imageandtoolsfolder.zip'
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  unzip:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Extract file
-        run: unzip -o "shaders.zip"
-      - name: Save to repo
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract and remove imageandtoolsfolder.zip
         run: |
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
+          if [ -f "imageandtoolsfolder.zip" ]; then
+            unzip -o "imageandtoolsfolder.zip" -d .
+            rm "imageandtoolsfolder.zip"
+          fi
+
+      - name: Commit and push extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
           git add .
-          git commit -m "Extract zip file"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "Extract imageandtoolsfolder.zip"
+            git push
+          fi
