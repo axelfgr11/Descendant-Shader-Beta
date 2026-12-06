@@ -3,7 +3,7 @@ A fork of Derivative, bringing better visuals, new features and bugfixes.
 
 # README.md
 
-Descendant Shader Beta, edited by afgr_11 (TikTok @afgr_11, YouTube @axefgr).
+Descendant Shader Beta, edited by afgr_11.
 Based on **Derivative** by HaringPro. Copyright (C) 2024 HaringPro. All Rights Reserved (see LICENSE).
 <img src="image/Screenshot.jpg" width="100%" height="100%">
 This is a long-term project, as well as my first Minecraft shaderpack. 
