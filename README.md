@@ -14,7 +14,8 @@ It aims to provide excellent image quality while maintaining good performance.
 * GeForceLegend - Technical guidance
 * Yi-Meng - Propaganda
 * factorization - Propaganda
-* afgr_11 - GLSL Port & Editor
+* afgr_11 - GLSL Ports & Publisher
+* 陈誉轩 (Chén Yùxuān) - Tester & Technical Mentor
 
 ### Credits and sources
 Descendant is a fork of **Derivative** by HaringPro, maintained separately by afgr_11.
