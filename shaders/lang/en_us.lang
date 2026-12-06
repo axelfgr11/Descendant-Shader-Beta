@@ -1,0 +1,698 @@
+﻿#--# INFO #--------------------------------------------------------------------#
+
+option.INFO=§b§lDescendant Shader
+option.INFO.comment=Descendant Shader 1.3.0b2, edited by afgr_11. Based on Derivative by HaringPro. Copyright (C) 2024 HaringPro. All Rights Reserved.
+#option.Version=Version
+value.INFO.0=§bby afgr_11
+value.INFO.1=§bby afgr_11
+value.Version.0=§a1.3.0b2
+value.Version.1=§a1.3.0b2
+
+#--# Profiles #----------------------------------------------------------------#
+
+#profile.Default=§bDefault
+#profile.Low=Low
+#profile.Medium=§bMedium<Default>
+#profile.High=§6High
+#profile.Ultra=§cUltra
+#profile.EXTREME=§cExtreme
+
+#--# Screens #-----------------------------------------------------------------#
+
+#screen.World=World
+#screen.Water=Water
+#screen.Transparent=Transparent
+#screen.Plants=Plants
+
+#screen.Atmospherics=Atmospherics
+#screen.Clouds=Clouds
+screen.PC=Planar Clouds
+screen.VC=Volumetric Clouds
+screen.CS=§eCloud Shadows
+screen.CC=Volumetric Clouds(Clear days)
+screen.CR=Volumetric Clouds(Rainy days)
+screen.VRay=Volumetric Fog & Volumetric Light
+
+#screen.Lighting=Lighting
+screen.Directlighting=Direct Lighting
+screen.Indirectlighting=Indirect Lighting
+
+#screen.Shadows=Shadows
+
+#screen.Surface=Surface
+screen.POM=Parallax Occlusion Mapping
+#screen.Reflections=Reflections
+#screen.Emissive=Emissive
+screen.SubsurfaceScattering=Subsurface Scattering
+screen.SurfaceMisc=Misc
+
+screen.PostProcessing=Post-Processing
+screen.Tonemap=Tone Mapping
+#screen.Exposure=Exposure
+option.DoF=Depth of Field
+#screen.Bloom=Bloom
+screen.TAA=Temporal Anti-Aliasing
+screen.MotionBlur=Motion Blur
+#screen.Vignette=Vignette
+#screen.Color=Misc
+
+#--# World #-------------------------------------------------------------------#
+
+option.BORDER_FOG=§bBorder Fog
+option.BORDER_FOG_FALLOFF=Border Fog Falloff
+option.WHITE_WORLD=§7White World
+option.WHITE_WORLD.comment=Renders all opaque textures as full white.
+option.DARK_END=§8DarkEnd
+option.DARK_END.comment=The unique atmosphere during the battle with End Dragon:)
+option.RAYTRACED_REFRACTION=§eRaytraced Refraction
+option.REFRACTIVE_DISPERSION=§6Refraction Dispersion
+
+#--# Water #-------------------------------------------------------------------#
+
+option.WATER_WAVE_HEIGHT=Water Wave Height
+option.WATER_WATER_WAVE_SPEED=Water Wave Speed
+option.WATER_FOG_DENSITY=Water Fog Density
+option.WATER_FOG_DENSITY.comment=Density of water fog, higher values make the water more turbid.
+option.WATER_REFRACT_IOR=Refractive Index of Water
+option.WATER_CAUSTICS=§bWater Caustics
+option.WATER_CAUSTICS.comment=The dispersion of photons formed when light passes through water and is projected to the bottom of the water.
+option.WATER_PARALLAX=§eWater Parallax
+option.WATER_PARALLAX.comment=Parallax effect caused by water waves.
+
+#--# Transparent #-------------------------------------------------------------#
+
+option.GLASS_TEXTURE_ALPHA=Stained Glass Texture Alpha
+option.GLASS_TEXTURE_ALPHA.comment=Higher values result in sharper textures. Also affects ice, slime blocks and etc.
+option.GLASS_REFRACT_IOR=Refractive Index of Ice
+option.GLASS_REFRACT_IOR.comment=Also affects ice, slime blocks and etc.
+
+#--# Plants #------------------------------------------------------------------#
+
+option.PLANTS_WAVE_EFFECTS=§bPlants Wave Effects
+option.PLANTS_TOUCH_EFFECTS=§ePlants Touch effects
+option.PLANTS_TOUCH_EFFECTS.comment=Displacement of some plants when in contact with them.
+option.GENERAL_GRASS_FIX=General Grass Fix
+option.GENERAL_GRASS_FIX.comment=Detect if an unspecied block is a plant by normals.
+
+#--# Atmospherics #------------------------------------------------------------#
+
+option.VOLUMETRIC_CLOUDS=§6Volumetric Clouds
+option.PLANAR_CLOUDS=§6Planar Clouds
+option.LAND_ATMOSPHERIC_SCATTERING=§bLand Atmospheric Scattering
+option.SKY_GROUND=§6Sky Ground
+option.AURORA=§eAurora
+option.AURORA_STRENGTH=Aurora Strength
+option.STARS_INTENSITY=Stars Intensity
+option.STARS_COVERAGE=Stars Coverage
+option.SKY_RENDER_RESOLUTION=Skybox Render Resolution
+
+option.ATMOSPHERE_BOTTOM_ALTITUDE=Atmosphere Bottom Altitude
+option.ATMOSPHERE_TOP_ALTITUDE=Atmosphere Top Altitude
+prefix.ATMOSPHERE_BOTTOM_ALTITUDE=-
+
+#--# Clouds #------------------------------------------------------------------#
+
+option.TEMPORAL_UPSCALING=Temporal Upscaling
+suffix.TEMPORAL_UPSCALING=x
+option.MAX_BLENDED_FRAMES=Max blended frames
+
+option.FULL_AERIAL_PERSPECTIVE=§7Full Aerial Perspective
+
+option.CLOUDS_SPEED=§bClouds Speed
+option.CLOUD_CUMULUS_SUNLIGHT_SAMPLES=Sunlight Samples
+option.CLOUD_CUMULUS_SKYLIGHT_SAMPLES=Skylight Samples
+
+option.CLOUD_CUMULUS_CLEAR_ALTITUDE=Altitude
+option.CLOUD_CUMULUS_CLEAR_ALTITUDE.comment=Height of the volumetric cloudsData from sea level. Higher values cause the volumetric cloudsData to be generated at a higher altitude.
+suffix.CLOUD_CUMULUS_CLEAR_ALTITUDE=(x3)m
+option.CLOUD_CUMULUS_CLEAR_THICKNESS=Thickness
+option.CLOUD_CUMULUS_CLEAR_THICKNESS.comment=Vertical coverage of volumetric cloudsData. Higher values result in thicker volumetric cloudsData.
+suffix.CLOUD_CUMULUS_CLEAR_THICKNESS=m
+option.CLOUD_CUMULUS_CLEAR_COVERY=Coverage
+option.CLOUD_CUMULUS_CLEAR_COVERY.comment=Horizontal coverage of volumetric cloudsData. Higher values result in volumetric cloudsData with larger areas.
+option.CLOUD_CUMULUS_CLEAR_DENSITY=Density
+option.CLOUD_CUMULUS_CLEAR_DENSITY.comment=Density of surfaces of the volumetric cloudsData. Higher values result in clearer edges of the volumetric cloudsData.
+option.CLOUD_CUMULUS_CLEAR_SUNLIGHTING=Sunlight Intensity
+option.CLOUD_CUMULUS_CLEAR_SKYLIGHTING=Skylight Intensity
+option.CLOUD_CUMULUS_CLEAR_HIGHLIGHT_BRIGHTNESS=Diffused Highlight Brightness
+
+option.CLOUD_CUMULUS_RAIN_ALTITUDE=Altitude
+option.CLOUD_CUMULUS_RAIN_ALTITUDE.comment=Height of the volumetric cloudsData from sea level. Higher values cause the volumetric cloudsData to be generated at a higher altitude.
+suffix.CLOUD_CUMULUS_RAIN_ALTITUDE=(x3)m
+option.CLOUD_CUMULUS_RAIN_THICKNESS=Thickness
+option.CLOUD_CUMULUS_RAIN_THICKNESS.comment=Vertical coverage of volumetric cloudsData. Higher values result in thicker volumetric cloudsData.
+suffix.CLOUD_CUMULUS_RAIN_THICKNESS=m
+option.CLOUD_CUMULUS_RAIN_COVERY=Coverage
+option.CLOUD_CUMULUS_RAIN_COVERY.comment=Horizontal coverage of volumetric cloudsData. Higher values result in volumetric cloudsData with larger areas.
+option.CLOUD_CUMULUS_RAIN_DENSITY=Density
+option.CLOUD_CUMULUS_RAIN_DENSITY.comment=Density of surfaces of the volumetric cloudsData. Higher values result in clearer edges of the volumetric cloudsData.
+option.CLOUD_CUMULUS_RAIN_SUNLIGHTING=Sunlight Intensity
+option.CLOUD_CUMULUS_RAIN_SKYLIGHTING=Skylight Intensity
+option.CLOUD_CUMULUS_RAIN_HIGHLIGHT_BRIGHTNESS=Diffused Highlight Brightness
+
+option.CLOUD_CUMULUS_SAMPLES=Samples
+option.CLOUD_LOCAL_COVERAGE=§eLocal Coverage
+option.CLOUD_LOCAL_COVERAGE.comment=Adjusts the coverage of the volumetric cloudsData using noises. Random distribution in a large scale.
+
+option.CIRRUS_CLOUDS=§e§eCirrus Clouds
+value.CIRRUS_CLOUDS.0=Off
+value.CIRRUS_CLOUDS.1=Type 1
+value.CIRRUS_CLOUDS.2=Type 2
+option.CIRROCUMULUS_CLOUDS=§6Cirrocumulus Clouds
+option.CLOUDS_WEATHER=§aCloud Weather
+#option.WEATHER_CLOUDS=§bPlanar Cloud Type
+#value.WEATHER_CLOUDS.0=§eCirrus Only
+#value.WEATHER_CLOUDS.1=§6Cirrocumulus Only
+#value.WEATHER_CLOUDS.2=§aCirrus+Cirrocumulus(Weather System ON)
+
+option.CLOUD_PLANE_ALTITUDE=Altitude
+option.CLOUD_PLANE_ALTITUDE.comment=Height of the planar cloudsData from sea level. Higher values cause the planar cloudsData to be generated at a higher altitude.
+suffix.CLOUD_PLANE_ALTITUDE=m
+
+option.CLOUD_PLANE0_DENSITY=Density
+option.CLOUD_PLANE0_DENSITY.comment=The degree of clustering of plane cloudsData. Higher values cause plane cloudsData to cluster closer together.
+option.CLOUD_PLANE0_COVERY=Coverage
+option.CLOUD_PLANE0_COVERY.comment=Horizontal stretching of flat cloudsData. Higher values will make the plane cloud look wider.
+
+option.CLOUD_PLANE1_DENSITY=Density
+option.CLOUD_PLANE1_DENSITY.comment=The degree of clustering of plane cloudsData. Higher values cause plane cloudsData to cluster closer together.
+option.CLOUD_PLANE1_COVERY=Coverage
+option.CLOUD_PLANE1_COVERY.comment=Horizontal stretching of flat cloudsData. Higher values will make the plane cloud look wider.
+
+option.CLOUDS_SHADOW=§6Clouds Shadows
+option.PC_SHADOW=§aPlanar Clouds Shadows
+option.VC_SHADOW=§bVolumetric Clouds Shadows
+
+#--# Volumetric Ray #----------------------------------------------------------#
+
+option.VOLUMETRIC_FOG=§6Volumetric Fog
+option.FOG_TYPE=§bFog Type
+value.FOG_TYPE.0=No Noise(Low)
+value.FOG_TYPE.1=Cloudy Fog Lite(Medium)
+value.FOG_TYPE.2=Cloudy Fog(High)
+value.FOG_TYPE.3=Cloudy Sea(Ultra)
+option.RAY_STAINED_GLASS_TINT=§aStained Glass Tint
+option.VOLUMETRIC_FOG_DENSITY=Volumetric Fog Density
+option.VOLUMETRIC_FOG_FALLOFF=Volumetric Fog Falloff
+option.VOLUMETRIC_FOG_SAMPLES=Volumetric Fog & Volumetric Light Samples
+option.SEA_LEVEL=Sea Level
+option.FALLOFF_START=Falloff Start
+
+option.VOLUMETRIC_LIGHT=§6Volumetric Light
+option.VOLUMETRIC_LIGHT_STRENGTH=Volumetric Light Strength
+
+option.UW_VOLUMETRIC_LIGHT=§eUnderwater Volumetric Light
+option.UW_VOLUMETRIC_LIGHT_STRENGTH=Underwater Volumetric Light Strength
+option.UW_VOLUMETRIC_LIGHT_LENGTH=Underwater Volumetric Light Sampling Length
+
+#--# Shadow #------------------------------------------------------------------#
+
+option.SHADOW_MAP_BIAS=Shadow Map Bias
+option.shadowMapResolution=Shadow Map Resolution
+option.shadowMapResolution.comment=Smoothness of shadows. Higher values result in smoother shadows.
+suffix.shadowMapResolution=²
+
+option.shadowDistance=Shadow Render Distance
+value.shadowDistance.64.0=4
+value.shadowDistance.80.0=5
+value.shadowDistance.96.0=6
+value.shadowDistance.112.0=7
+value.shadowDistance.128.0=8
+value.shadowDistance.160.0=10
+value.shadowDistance.192.0=12
+value.shadowDistance.224.0=14
+value.shadowDistance.256.0=16
+value.shadowDistance.320.0=20
+value.shadowDistance.384.0=24
+value.shadowDistance.512.0=32
+value.shadowDistance.768.0=48
+value.shadowDistance.1024.0=64
+value.shadowDistance.2048.0=128
+value.shadowDistance.4096.0=256
+value.shadowDistance.8192.0=512
+value.shadowDistance.16384.0=1024
+value.shadowDistance.32768.0=2048
+value.shadowDistance.65536.0=4096
+suffix.shadowDistance=Chunks
+
+option.PCF_SAMPLES=Filtering Samples
+option.COLORED_SHADOWS=§bStained Glass Colored Shadows
+option.SCREEN_SPACE_SHADOWS=§dScreen Space Shadows
+option.SHADOW_BACKFACE_CULLING=§cShadow Backface Culling
+
+option.DH_SHADOW=§eDistant Horizons Shadowing
+
+#--# Lighting #----------------------------------------------------------------#
+
+option.BASIC_BRIGHTNESS=§bBasic Brightness
+option.BASIC_BRIGHTNESS_NETHER=§bNether Basic Brightness
+option.BASIC_BRIGHTNESS_END=§bEnd Basic Brightness
+option.sunPathRotation=Sun Path Rotation Angle
+suffix.sunPathRotation=°
+
+option.SUNLIGHT_INTENSITY=Sunlight Intensity
+option.SUNLIGHT_INTENSITY.comment=Intensity of Sunlight. Higher values will make the sunlight brighter
+option.SKYLIGHT_INTENSITY=Skylight Intensity
+option.SKYLIGHT_INTENSITY.comment=Intensity of Skylight. Higher values will make the skylight brighter
+option.NIGHT_BRIGHTNESS=Night Brightness
+option.NIGHT_BRIGHTNESS.comment=The atmosphere and illumination brightness at night. Higher values will make the night brighter
+
+option.TORCHLIGHT_BRIGHTNESS=Light Source Brightness
+option.TORCHLIGHT_BRIGHTNESS.comment=Brightness of light sources. Higher values will make the light brighter
+option.TORCHLIGHT_COLOR_TEMPERATURE=Light Source Color Temperatrue
+option.TORCHLIGHT_COLOR_TEMPERATURE.comment=Color temperatrue of light sources.
+suffix.TORCHLIGHT_COLOR_TEMPERATURE=K
+option.HELD_TORCHLIGHT=§eHandheld Lighting
+option.HELD_TORCHLIGHT.comment=Handheld light sources can light up around
+option.HELDLIGHT_BRIGHTNESS=Handheld Lighting Brightness
+
+option.SSAO_ENABLED=§bScreen Space Ambient Occlusion
+option.SSAO_ENABLED.comment=Adds soft shadow-y darkness around surface contact or intersection.
+option.SSAO_SAMPLES=Ambient Occlusion Samples
+option.SSAO_STRENGTH=Ambient Occlusion Strength
+
+option.GI_ENABLED=§6Global Illumination
+option.GI_ENABLED.comment=Enables RSM(Reflective Shadow Maps) global illumination. Simulates sunlight diffuse reflections.
+option.GI_SAMPLES=Global Illumination Samples
+option.GI_SAMPLES.comment=Global illumination quality. Higher values result in fewer artifacts.
+option.GI_RENDER_RESOLUTION=Global Illumination Render Resolution
+option.GI_RENDER_RESOLUTION.comment=Global illumination render resolution. Lower resolutions result in more significant aliasing.
+option.GI_RADIUS=Global Illumination Radius
+option.GI_RADIUS.comment=Radius of Global Illumination. Higher values will make it spread farther
+option.GI_BRIGHTNESS=Global Illumination Brightness
+
+#--# Surface #-----------------------------------------------------------------#
+
+option.ANISOTROPIC_FILTER=Anisotropic filter
+value.ANISOTROPIC_FILTER.0=Off
+value.ANISOTROPIC_FILTER.2=2x
+value.ANISOTROPIC_FILTER.4=4x
+value.ANISOTROPIC_FILTER.8=8x
+value.ANISOTROPIC_FILTER.16=16x
+value.ANISOTROPIC_FILTER.32=32x
+value.ANISOTROPIC_FILTER.64=64x
+
+option.TEXTURE_FORMAT=§bPBR Format
+value.TEXTURE_FORMAT.0=§elab PBR
+value.TEXTURE_FORMAT.1=§6SEUS PBR
+
+option.NORMAL_MAP=Normal Mapping
+option.NORMAL_MAP.comment=Pre option for effects such as parallax. Please enable this option when using resource packs with normal maps.
+option.SPECULAR_MAP=Specular Mapping
+option.SPECULAR_MAP.comment=Pre option for effects such as reflections. Please enable this option when using resource packs with specular maps.
+
+option.POROSITY=labPBR Porosity
+
+option.TEXTURE_RESOLUTION=Texture Resolution
+option.PARALLAX=§6Parallax
+option.PARALLAX.comment=When supported by the resource packs, adds bumpy details to surfaces. Results in different details at different viewing angles.
+option.SMOOTH_PARALLAX=§bSmooth Parallax
+option.PARALLAX_SHADOW=Parallax Shadows
+option.PARALLAX_SAMPLES=Parallax Samples
+option.PARALLAX_SAMPLES.comment=Adjusting this option could significantly improve parallax quality, but also impact performance by an important amount.
+option.PARALLAX_REFINEMENT=§aParallax Refinement
+option.PARALLAX_REFINEMENT_STEPS.comment=Enabling this option could improve parallax sampling with a slight impact to performance.
+option.PARALLAX_REFINEMENT_STEPS=Parallax Refinement Steps
+option.PARALLAX_DEPTH=Parallax Depth
+option.PARALLAX_DEPTH.comment=Parallax depth. Higher values will increase the height difference.
+option.PARALLAX_BASED_NORMAL=Parallax Based Normal
+option.PARALLAX_BASED_NORMAL.comment=Using normal generated from parallax data but not normalmap sample when there is parallax depth.
+
+option.SPECULAR_HIGHLIGHT_BRIGHTNESS=Specular Highlight Brightness
+option.ROUGH_REFLECTIONS=§eRough Reflections
+option.ROUGH_REFLECTIONS.comment=Enables roughness GGX VNDF. Severely impacts performance and causes a large amount of noise.
+option.ROUGH_REFLECTIONS_THRESHOLD=§eRough Reflections Threshold
+option.REFLECTION_FILTER=§6Reflection Filtering
+option.REFLECTION_FILTER.comment=Reduces the noise caused by roughness reflections.
+option.HQ_TRACING=§dHigh-Quality Tracing
+option.RAYTRACE_REFINEMENT=§aRay Tracing Refinement
+option.RAYTRACE_REFINEMENT_STEPS=Ray Tracing Refinement Steps
+option.RAIN_SPLASH_EFFECT=§aRain Splash Effects
+option.RAIN_SPLASH_EFFECT.comment=Circular waves formed by raindrops during rain.
+option.FORCE_WET_EFFECT=§bWet Effects During Rain
+option.FORCE_WET_EFFECT.comment=Simulation of surface water accumulation during rain.
+option.RAIN_SPLASH_BILATERAL=Bilateral Filtering for Rain Splash
+option.RAIN_SPLASH_BILATERAL.comment=Uses smooth raindrops instead of precise pixel raindrops.
+option.RAYTRACE_SAMPLES=Ray Tracing Samples
+option.RAYTRACE_SAMPLES.comment=Number of trace samples for screen space reflections.
+option.SPECULAR_TAIL_CLAMP=Tail Clamping
+option.SPECULAR_TAIL_CLAMP.comment=Clamps jitters in rough reflections.
+
+option.EMISSION_MODE=§6Emissive Mode
+value.EMISSION_MODE.0=Hardcoded
+value.EMISSION_MODE.1=Hardcoded+PBR
+value.EMISSION_MODE.2=PBR Only
+option.EMISSION_BRIGHTNESS=Emissive Brightness
+option.EMISSIVE_CURVE=Emissive Curve
+option.EMISSIVE_ORES=§eEmissive Ores
+option.EMISSIVE_SELECT_OUTLINE=§bEmissive Select Outline
+
+option.SUBSERFACE_SCATTERING_MODE=§bSubsurface Scattering Mode
+value.SUBSERFACE_SCATTERING_MODE.0=Hardcoded
+value.SUBSERFACE_SCATTERING_MODE.1=Hardcoded+labPBR
+value.SUBSERFACE_SCATTERING_MODE.2=labPBR Only
+option.SUBSERFACE_SCATTERING_STRENTGH=Subsurface Scattering Strength
+
+option.BOAT_LEAK_FIX=Boat Leak Fix
+option.BOAT_LEAK_FIX.comment=Possible issues with resource packs that have modified the boat's model.
+option.ENTITY_STATUS_COLOR=§cEntity Status Color
+option.ENTITY_STATUS_COLOR.comment=Color changes when entities are damaged or otherwise.
+option.ENTITY_EYES_LIGHTING=§6Glowing Entity Eyes
+option.ENTITY_EYES_LIGHTING.comment=Glowing effects of some entities and some entity's eyes.
+option.RAIN_SPARKLE=§bRain Sparkle
+option.RAIN_SPARKLE.comment=Simulation of the sparkling effect of raindrops.
+option.MOD_BLOCK_SUPPORT=§cMod Block Support
+
+#--# Post Processing #---------------------------------------------------------#
+
+option.CINEMATIC_EFFECT=§8Cinematic Effect
+
+option.DOF_ENABLED=§aDepth of Field
+option.DOF_CHROMA_DISPERSION=§6DoF Chroma Dispersion
+option.FOCUS_MODE=Focus Mode
+value.FOCUS_MODE.0=Automatic
+value.FOCUS_MODE.1=Manual
+option.MANUAL_FOCUS=Manual Focus
+suffix.MANUAL_FOCUS=m
+option.DOF_SAMPLES=DoF Samples
+option.DOF_INTENSITY=DoF Intensity
+option.DOF_ANAMORPHIC_RATIO=DoF Anamorphic Ratio
+option.CAMERA_APERTURE=Camera Aperture
+option.FOCUSING_SPEED=Focusing Speed
+
+option.AUTO_EXPOSURE=§6Auto Exposure
+option.EXPOSURE_SPEED=Exposure Speed
+option.AUTO_EXPOSURE_LOD=Auto Exposure Lod
+option.AUTO_EXPOSURE_BIAS=Auto Exposure Bias
+#option.AUTO_EXPOSURE_VALUE=Auto Exposure Value
+option.MANUAL_EXPOSURE_VALUE=Manual Exposure Value
+
+option.TAA_ENABLED=§eTemporal Anti-Aliasing
+option.TAA_ENABLED.comment=Uses previous frames and jitters to filter the next frame to smooth the image and trys to eliminate aliasing. Could cause blurry images when moves too fast. When the render resolution is too low, it could cause significant jitters. When FPS is too low, it could result in longer time to get a smooth image.
+option.TAA_SHARPEN=§bTAA Sharpening
+option.TAA_SHARPNESS=TAA Sharpness
+
+option.MOTION_BLUR=§eMotion Blur
+option.MOTION_BLUR.comment=Applies blur to the image when moving the camera.
+option.MOTION_BLUR_SAMPLES=Motion Blur Samples
+option.MOTION_BLUR_STRENGTH=Motion Blur Strength
+
+option.BLOOM_ENABLED=§eBloom
+option.BLUR_SAMPLES=Blur Samples
+value.BLUR_SAMPLES.1=3x3
+value.BLUR_SAMPLES.2=5x5
+value.BLUR_SAMPLES.3=7x7
+value.BLUR_SAMPLES.4=9x9
+value.BLUR_SAMPLES.5=11x11
+value.BLUR_SAMPLES.6=13x13
+option.BLOOM_AMOUNT=Bloom Amount
+option.BLOOM_AMOUNT.comment=Glow on bright things. Higher values caused larger affected areas and more blurry images.
+option.BLOOMY_FOG=Bloomy Fog
+option.BLOOMY_FOG.comment=Uses bloom to simulate fog scattering.
+
+option.VIGNETTE_ENABLED=§eVignette
+option.VIGNETTE_STRENGTH=Vignette Strength
+
+option.CAS_ENABLED=§bFidelityFX CAS
+option.CAS_ENABLED.comment=AMD FidelityFX Contrast-Adaptive Sharpening. Sharpens the final image
+option.CAS_STRENGTH=CAS Strength
+
+option.TONEMAP=§6Tonemap
+value.TONEMAP.AgX_Minimal=AgX Minimal
+value.TONEMAP.AgX_Full=AgX Full
+
+option.PURKINJE_SHIFT=§aPurkinje Shift
+option.PURKINJE_SHIFT.comment=Purkinje Shift:. A change in peak sensitivity to light under changing illumination.
+
+option.COLOR_GRADING=Color-Grading
+option.COLOR_GRADING.comment=§bFront of the following adjustable options. Adjusts the color palette of the final image.
+option.BRIGHTNESS=Brightness
+option.CONTRAST=Contrast
+option.GAMMA=Gamma
+option.SATURATION=Saturation
+option.WHITE_BALANCE=White Balance
+suffix.WHITE_BALANCE=K
+
+#--# Debug #-------------------------------------------------------------------#
+
+value.DEBUG_NORMAL.0=Off
+value.DEBUG_NORMAL.1=View Normal
+value.DEBUG_NORMAL.2=World Normal
+
+#--# MAIN MENU #-----------------------------------------------------------------------#
+
+option.EDITED_BY=§7Edited by
+option.EDITED_BY.comment=Descendant Shader edit by afgr_11 (TikTok @afgr_11, YouTube @axefgr).
+value.EDITED_BY.0=§bafgr_11
+value.EDITED_BY.1=§dafgr_11
+
+profile.Microwave=§8Microwave
+profile.Low=§cLow
+profile.Medium=§eMedium §7(Default)
+profile.High=§aHigh
+profile.Ultra=§bUltra
+profile.Max=§d§lMax
+
+option.VIBE=§dConfig
+option.VIBE.comment=Complete look presets. §eDefault§r uses the manual sliders. Any other config overrides tonemap, colors, vignette and more: §bRay Tracing§r also turns on world reflections, §dWarm Soft§r turns on cloud shadows, greener lake water and bigger clouds, §dBlossom§r is pink, §4Horror§r is dark, cold and foggy.
+value.VIBE.0=§fDefault §7(Manual)
+value.VIBE.1=§6Film
+value.VIBE.2=§aSurvival
+value.VIBE.3=§bRay Tracing
+value.VIBE.4=§dWarm Soft
+value.VIBE.5=§dBlossom
+value.VIBE.6=§4Horror
+
+screen.World=§aWorld
+screen.Atmospherics=§bAtmospherics
+screen.Surface=§6Surface
+screen.Lighting=§eLighting
+screen.Shadows=§7Shadows
+screen.PostProcessing=§dPost-Processing
+screen.Debug=§cDebug
+screen.Extras=§dExtras
+screen.Extras.comment=Features added by afgr_11: performance, camera effects, weather and watermark.
+
+#--# NUBIS Clouds #--------------------------------------------------------------------#
+
+screen.NUBIS=§bNUBIS Clouds
+screen.NUBIS.comment=Volumetric cumulus clouds (Nubis style, original implementation).
+screen.NubisClear=§eClear Weather
+screen.NubisClear.comment=Cloud layer used on clear days.
+screen.NubisRain=§9Rainy Weather
+screen.NubisRain.comment=Cloud layer used when it rains (blends in with the weather).
+screen.NubisShape=§dShape & Look
+screen.NubisShape.comment=Noise scales, detail and shading of the clouds.
+
+option.NUBIS_QUALITY=§bMarch Quality
+option.NUBIS_QUALITY.comment=Multiplier for the number of ray-march steps. Higher is smoother but §cmuch heavier§r.
+suffix.NUBIS_QUALITY=x
+
+option.NUBIS_BRIGHTNESS=§bBrightness
+option.NUBIS_BRIGHTNESS.comment=Overall cloud brightness. §aClouds too dark? Raise this.§r 1.0 is calibrated to match Derivative's lighting.
+suffix.NUBIS_BRIGHTNESS=x
+
+option.NUBIS_SPEED=§bCloud Speed
+option.NUBIS_SPEED.comment=How fast the clouds drift. 0.0 = frozen, 1.0 = normal drift.
+suffix.NUBIS_SPEED=x
+
+option.NUBIS_LIGHTING_STEPS=§bLighting Steps
+option.NUBIS_LIGHTING_STEPS.comment=Samples toward the sun for each cloud sample. Lower = faster, flatter lighting.
+
+option.NUBIS_CLEAR_ALTITUDE=§eAltitude
+option.NUBIS_CLEAR_ALTITUDE.comment=Height of the bottom of the cloud layer.
+suffix.NUBIS_CLEAR_ALTITUDE=m
+option.NUBIS_CLEAR_THICKNESS=§eThickness
+option.NUBIS_CLEAR_THICKNESS.comment=Height of the cloud layer. Thicker layers make taller clouds (more expensive).
+suffix.NUBIS_CLEAR_THICKNESS=m
+option.NUBIS_CLEAR_COVERY=§eCoverage
+option.NUBIS_CLEAR_COVERY.comment=How much of the sky is covered by clouds.
+option.NUBIS_CLEAR_DENSITY=§eDensity
+option.NUBIS_CLEAR_DENSITY.comment=How opaque the clouds are. Higher = more solid and darker inside.
+option.NUBIS_CLEAR_SUNLIGHTING=§eSunlighting
+option.NUBIS_CLEAR_SUNLIGHTING.comment=Brightness of direct sun/moon light on the clouds. §aClouds too dark? Raise this.
+option.NUBIS_CLEAR_SKYLIGHTING=§eSkylighting
+option.NUBIS_CLEAR_SKYLIGHTING.comment=Brightness of ambient sky light on the clouds. §aShadowed parts too dark? Raise this.
+option.NUBIS_CLEAR_SCALE=§eNoise Scale
+option.NUBIS_CLEAR_SCALE.comment=Overall size of the cloud shapes. Lower = bigger clouds.
+
+option.NUBIS_RAIN_ALTITUDE=§9Altitude
+option.NUBIS_RAIN_ALTITUDE.comment=Height of the bottom of the cloud layer while raining.
+suffix.NUBIS_RAIN_ALTITUDE=m
+option.NUBIS_RAIN_THICKNESS=§9Thickness
+option.NUBIS_RAIN_THICKNESS.comment=Height of the cloud layer while raining.
+suffix.NUBIS_RAIN_THICKNESS=m
+option.NUBIS_RAIN_COVERY=§9Coverage
+option.NUBIS_RAIN_COVERY.comment=How much of the sky is covered by clouds while raining.
+option.NUBIS_RAIN_DENSITY=§9Density
+option.NUBIS_RAIN_DENSITY.comment=How opaque the clouds are while raining.
+option.NUBIS_RAIN_SUNLIGHTING=§9Sunlighting
+option.NUBIS_RAIN_SUNLIGHTING.comment=Brightness of direct light on the clouds while raining.
+option.NUBIS_RAIN_SKYLIGHTING=§9Skylighting
+option.NUBIS_RAIN_SKYLIGHTING.comment=Brightness of ambient sky light on the clouds while raining.
+option.NUBIS_RAIN_SCALE=§9Noise Scale
+option.NUBIS_RAIN_SCALE.comment=Overall size of the cloud shapes while raining.
+
+option.NUBIS_BASE_NOISE_SCALE=§dBase Noise Scale
+option.NUBIS_BASE_NOISE_SCALE.comment=Size of the large cloud shapes. Lower = bigger puffs.
+option.NUBIS_DETAILED_NOISE_SCALE=§dDetail Noise Scale
+option.NUBIS_DETAILED_NOISE_SCALE.comment=Size of the small details on the cloud edges.
+option.NUBIS_DETAILED_NOISE_STRENGTH=§dDetail Strength
+option.NUBIS_DETAILED_NOISE_STRENGTH.comment=How strongly the detail noise erodes the clouds. Higher = more ragged edges.
+option.NUBIS_COVERAGE_NOISE_OFFSET=§dCoverage Pattern
+option.NUBIS_COVERAGE_NOISE_OFFSET.comment=Shifts the pattern of where clouds appear in the sky.
+option.NUBIS_BOTTOM_BRIGHTNESS=§dBottom Brightness
+option.NUBIS_BOTTOM_BRIGHTNESS.comment=Ambient light at the cloud base. Higher = lighter underside and less contrast.
+option.NUBIS_OUTSCATTER_FACTOR=§dOutscatter
+option.NUBIS_OUTSCATTER_FACTOR.comment=Darkening of thin cloud edges (powder effect). Higher = darker edges and brighter cores.
+
+#--# EXTRAS #--------------------------------------------------------------------------#
+
+screen.Performance=§aPerformance
+screen.Performance.comment=Quick access to the options that matter most for FPS.
+screen.CameraFX=§dCamera Effects
+screen.CameraFX.comment=VHS, Bodycam, CRT and Retro Pixel looks. Applied on top of the final image.
+screen.WeatherFX=§9Weather
+screen.WeatherFX.comment=Rain particles and wet surfaces.
+screen.NubisMark=§aWatermark
+screen.NubisMark.comment=Shows "Descendant Beta" with the version below it in the middle of the screen, in Minecraft's own font.
+
+option.CAMERA_FX=§dCamera Effect
+option.CAMERA_FX.comment=Pick a camera look. Works with any config.
+value.CAMERA_FX.0=§7Off
+value.CAMERA_FX.1=§dVHS
+value.CAMERA_FX.2=§cBodycam
+value.CAMERA_FX.3=§aCRT
+value.CAMERA_FX.4=§6Retro Pixel
+option.CAMERA_FX_STRENGTH=§dEffect Strength
+option.CAMERA_FX_STRENGTH.comment=Strength of distortion, color bleeding and noise.
+suffix.CAMERA_FX_STRENGTH=x
+
+option.RAIN_PARTICLE_INTENSITY=§9Rain Particle Intensity
+option.RAIN_PARTICLE_INTENSITY.comment=How strong and visible the rain streaks are. Higher = heavier rain.
+suffix.RAIN_PARTICLE_INTENSITY=x
+
+option.WATERMARK_MODE=§aWatermark
+option.WATERMARK_MODE.comment=Off, Fade Out (visible for a few seconds after loading, then fades away) or Always visible.
+value.WATERMARK_MODE.0=§7Off
+value.WATERMARK_MODE.1=§bFade Out
+value.WATERMARK_MODE.2=§aAlways
+option.WATERMARK_DURATION=§aVisible For
+option.WATERMARK_DURATION.comment=Seconds the watermark stays visible before it starts fading (Fade Out mode only).
+suffix.WATERMARK_DURATION=s
+option.WATERMARK_SIZE=§aSize
+option.WATERMARK_SIZE.comment=Size of the text in the middle of the screen ("Descendant Beta" with the version below it). Scales with the resolution.
+option.WATERMARK_OPACITY=§aOpacity
+option.WATERMARK_OPACITY.comment=Transparency of the watermark.
+option.WATERMARK_FLIP_Y=§7Flip Vertically
+option.WATERMARK_FLIP_Y.comment=Turn this on only if the text appears upside down.
+
+#--# DEBUG #---------------------------------------------------------------------------#
+
+option.WORLD_REFLECTION=§cWorld Reflections
+option.WORLD_REFLECTION.comment=Gives every opaque surface a reflection, like "all blocks reflective" in other packs. §cVery heavy§r on weak devices.
+option.WORLD_REFLECTION_REFLECTIVITY=§cReflection Strength
+option.WORLD_REFLECTION_REFLECTIVITY.comment=How strongly forced reflections show (Fresnel base reflectivity). Higher = more mirror-like sky and scene on every block. 0.04 is realistic, 0.08+ looks closer to other packs.
+option.WORLD_REFLECTION_SMOOTHNESS=§cReflection Smoothness
+option.WORLD_REFLECTION_SMOOTHNESS.comment=How smooth (mirror-like) the forced reflections are. Higher = sharper reflections.
+
+#--# SHADOW DISTANCE (extra values) #--------------------------------------------------#
+
+value.shadowDistance.16.0=1
+value.shadowDistance.32.0=2
+value.shadowDistance.48.0=3
+
+#--# 1.3.0a: BLOCKY CLOUDS #------------------------------------------------------------#
+
+screen.NubisBlocky=§fBlocky Clouds
+screen.NubisBlocky.comment=Soft, rounded Minecraft-style cloud blocks. Replaces the NUBIS cumulus while enabled (keep Volumetric Clouds on).
+option.BLOCKY_CLOUDS=§fBlocky Clouds
+option.BLOCKY_CLOUDS.comment=Turn on rounded, blocky clouds instead of the NUBIS cumulus clouds.
+option.BLOCKY_CLOUD_ALTITUDE=§fAltitude
+option.BLOCKY_CLOUD_ALTITUDE.comment=Height of the bottom of the blocky clouds.
+suffix.BLOCKY_CLOUD_ALTITUDE=m
+option.BLOCKY_CLOUD_THICKNESS=§fThickness
+option.BLOCKY_CLOUD_THICKNESS.comment=Height of each cloud block.
+suffix.BLOCKY_CLOUD_THICKNESS=m
+option.BLOCKY_CLOUD_SIZE=§fBlock Size
+option.BLOCKY_CLOUD_SIZE.comment=Width of each cloud block. Bigger = fewer, larger clouds.
+suffix.BLOCKY_CLOUD_SIZE=m
+option.BLOCKY_CLOUD_COVERAGE=§fCoverage
+option.BLOCKY_CLOUD_COVERAGE.comment=How much of the sky is covered by blocky clouds.
+option.BLOCKY_CLOUD_OPACITY=§fOpacity
+option.BLOCKY_CLOUD_OPACITY.comment=How solid the clouds are. Lower = see-through clouds.
+option.BLOCKY_CLOUD_ROUNDNESS=§fRoundness
+option.BLOCKY_CLOUD_ROUNDNESS.comment=Rounded edges. 0.0 = sharp boxes, 1.0 = very soft and puffy.
+option.BLOCKY_CLOUD_SPEED=§fCloud Speed
+option.BLOCKY_CLOUD_SPEED.comment=How fast the blocky clouds drift. 0.0 = frozen.
+suffix.BLOCKY_CLOUD_SPEED=x
+
+#--# 1.3.0a: WATER RIPPLES #------------------------------------------------------------#
+
+screen.WaterFX=§bWater Ripples
+screen.WaterFX.comment=Water interaction (Off / Simple / Wave Simulation), rain ripples and wave style.
+option.WATER_RIPPLE_RAIN=§bRain Ripples
+option.WATER_RIPPLE_RAIN.comment=Rain drop ripples on water. Only costs FPS while raining.
+option.WATER_RIPPLE_STRENGTH=§bRipple Strength
+option.WATER_RIPPLE_STRENGTH.comment=How strong the ripples look. Lower if they look too bumpy.
+suffix.WATER_RIPPLE_STRENGTH=x
+
+option.RIPPLE_INTENSITY=§bRain Ripple Density
+option.RIPPLE_INTENSITY.comment=How many rain ripples appear and how tight they are (default 0.85).
+option.WATER_WAVE_STYLE=§bWave Style
+option.WATER_WAVE_STYLE.comment=Derivative uses the pack's own waves. Swell (default) uses a softer noise-based wave normal.
+value.WATER_WAVE_STYLE.0=§7Derivative
+value.WATER_WAVE_STYLE.1=§bSwell
+option.WATER_WAVE_ECLIPSE_STRENGTH=§bSwell Wave Strength
+option.WATER_WAVE_ECLIPSE_STRENGTH.comment=Strength of the swell waves. 1.0x is the default. Raise it if the water looks too flat. Only used with the Swell wave style.
+suffix.WATER_WAVE_ECLIPSE_STRENGTH=x
+
+option.WATER_INTERACTION=§bPlayer Water Interaction
+option.WATER_INTERACTION.comment=How you and boats interact with water. §aSimple§r: a small ring where the camera enters or leaves the water. §aWave Simulation§r: real waves that spread, collide and fade around you while you wade or swim, and around boats (needs compute shaders, SSBO and custom images).
+value.WATER_INTERACTION.0=§7Off
+value.WATER_INTERACTION.1=§aSimple
+value.WATER_INTERACTION.2=§bWave Simulation
+option.WATER_SIM_STRENGTH=§bWave Simulation Strength
+option.WATER_SIM_STRENGTH.comment=How strongly the simulated waves bend the water surface. Only used by Wave Simulation.
+suffix.WATER_SIM_STRENGTH=x
+option.WATER_SIM_SCALE=§bWave Simulation Resolution
+option.WATER_SIM_SCALE.comment=The overall resolution of the wave simulation. §cPERFORMANCE COST:§r medium to very high. 50% is recommended for phones.
+value.WATER_SIM_SCALE.0=50%
+value.WATER_SIM_SCALE.1=100%
+value.WATER_SIM_SCALE.2=200%
+option.WATER_SIM_DISTANCE=§bWave Simulation Distance
+option.WATER_SIM_DISTANCE.comment=How far from the player waves are simulated (100% is about 25 m). §cPERFORMANCE COST:§r low to very high.
+value.WATER_SIM_DISTANCE.1=50%
+value.WATER_SIM_DISTANCE.2=100%
+value.WATER_SIM_DISTANCE.3=150%
+value.WATER_SIM_DISTANCE.4=200%
+option.WATER_SIM_FRAMERATE=§bWave Simulation Framerate
+option.WATER_SIM_FRAMERATE.comment=The framerate at which the simulation is calculated. At 30 FPS the accuracy is lowered. §cIf your in-game framerate can't keep up, the simulation will slow down.
+value.WATER_SIM_FRAMERATE.30=30 FPS
+value.WATER_SIM_FRAMERATE.60=60 FPS
+
+option.WATER_SIM_DETECTION=§bPlayer Detection
+option.WATER_SIM_DETECTION.comment=How the simulation knows you are in the water. §aAlways§r: no culling, the water reacts whenever you move, wherever the camera looks (also pushes water a bit when you walk next to it on land). §aSmart§r: only when water is detected at your feet, but depends on what the game draws and can miss.
+value.WATER_SIM_DETECTION.0=§aAlways
+value.WATER_SIM_DETECTION.1=§7Smart
+
+option.ENTITY_TRANSLUCENCY=§cEntity Translucency
+option.ENTITY_TRANSLUCENCY.comment=Alpha handling of entities. §aVanilla§r uses texture alpha x vertex alpha, §aTexture§r ignores the vertex alpha (default), §aCutout§r makes every entity fully opaque. The see-through player on Minecraft 26+ is fixed by the translucent entity pass.
+value.ENTITY_TRANSLUCENCY.0=§7Vanilla
+value.ENTITY_TRANSLUCENCY.1=§aTexture
+value.ENTITY_TRANSLUCENCY.2=§eCutout
+
+option.CAMERA_WATERDROPS=§dWater Drops
+option.CAMERA_WATERDROPS.comment=Drops on the camera lens while it rains and right after you come back to the surface after swimming.
+option.CAMERA_WATERDROPS_STRENGTH=§dWater Drops Amount
+option.CAMERA_WATERDROPS_STRENGTH.comment=How many drops appear.
+suffix.CAMERA_WATERDROPS_STRENGTH=x
+
+option.PUDDLE_WAVE_SIM=§bPuddle Waves
+option.PUDDLE_WAVE_SIM.comment=Rain puddles on the ground react to the wave simulation (walk through them). Needs Player Water Interaction set to Wave Simulation.
+
+option.WORLD_REFLECTION_CLOUDS=§cClouds In Reflections
+option.WORLD_REFLECTION_CLOUDS.comment=Show clouds in the reflection of the world. Off = the world reflects the sky without clouds (water always reflects clouds).
+
+option.RESOLUTION_FIX=§cResolution Fix
+option.RESOLUTION_FIX.comment=Fits the picture to the screen by its position instead of by pixel counts. Fixes the small, unstretched, differently colored window you get with render scale / upscaler / resolution mods. Turn it off only if something looks wrong.
