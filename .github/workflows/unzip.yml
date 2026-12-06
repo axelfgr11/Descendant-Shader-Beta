@@ -1,6 +1,7 @@
 name: Auto Unzip imageandtoolsfolder
 
 on:
+  workflow_dispatch:
   push:
     paths:
       - 'imageandtoolsfolder.zip'
@@ -31,4 +32,3 @@ jobs:
             git commit -m "Extract imageandtoolsfolder.zip"
             git push
           fi
-          
