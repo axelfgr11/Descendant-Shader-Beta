@@ -1,7 +1,7 @@
 # Descendant-Shader-Beta
 A fork of Derivative, bringing better visuals, new features and bugfixes.
 
-# Descendant Shader
+# README.md
 
 Descendant Shader Beta, edited by afgr_11 (TikTok @afgr_11, YouTube @axefgr).
 Based on **Derivative** by HaringPro. Copyright (C) 2024 HaringPro. All Rights Reserved (see LICENSE).
