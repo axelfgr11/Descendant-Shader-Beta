@@ -2,7 +2,7 @@
 A fork of Derivative, bringing better visuals, new features and bugfixes.
 
 # Description
-A shader pack for [Iris](https://www.irisshaders.dev/) with volumetric clouds, wave-simulated water, camera effects and one-click looks.
+A shader pack for [Iris](https://www.irisshaders.dev/) with volumetric clouds, wave-simulated water, camera effects and one-click visual configs.
 It started as a fork of **Derivative** by HaringPro and is maintained separately by afgr_11.
 It is built to stay playable on weak hardware, including phones running MobileGL.
 
