@@ -5,7 +5,6 @@ Descendant Shader Beta 1.3.0 by afgr_11 (TikTok @afgr_11, YouTube @axefgr).
 ## Base shader
 
 - Descendant is a fork of Derivative d24.4.4 by HaringPro, maintained separately by afgr_11.
-- Derivative is Copyright (C) 2024 HaringPro, All Rights Reserved. Descendant does not relicense it and makes no claim over it: Derivative's own terms still apply to Derivative's code in this pack.
 - Files of Derivative that were edited: shaders.properties, Settings.glsl, lang files, Deferred0.glsl, Deferred1.glsl, Final.glsl, Grade.glsl, Water.frag, Entities.frag, Entities.vert, Hand.frag, Shadow.frag, VolumetricClouds.glsl, deferred6.fsh, gbuffers_weather.fsh, Terrain.frag, Block.frag.
 
 ## Written by afgr_11 for Descendant
