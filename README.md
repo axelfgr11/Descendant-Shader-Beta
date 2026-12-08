@@ -1,6 +1,7 @@
 # Descendant-Shader-Beta
 A fork of Derivative, bringing better visuals, new features and bugfixes.
 
+# Description
 A shader pack for [Iris](https://www.irisshaders.dev/) with volumetric clouds, wave-simulated water, camera effects and one-click looks.
 It started as a fork of **Derivative** by HaringPro and is maintained separately by afgr_11.
 It is built to stay playable on weak hardware, including phones running MobileGL.
@@ -73,5 +74,5 @@ Thanks: afgr_11 (ports, editing, publishing), 陈誉轩 (Chén Yùxuān) (testin
 
 ## License
 
-Descendant's own code and assets are Copyright (c) 2026 afgr_11 and licensed under the **GNU General Public License v3.0** (see `LICENSE`).
+Descendant's own code and assets are Copyright (C) 2026 afgr_11 and licensed under the **GNU General Public License v3.0** (see `LICENSE`).
 Third-party parts keep their own licenses, listed in [CREDITS.md](CREDITS.md).
